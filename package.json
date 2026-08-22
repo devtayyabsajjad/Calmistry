@@ -23,7 +23,7 @@
     "react-markdown": "^9.0.1",
     "react-modal-video": "^2.0.2",
     "remark-gfm": "^4.0.0",
-    "uuid": "^10.0.0"
+    "uuid": "^14.0.0"
   },
   "devDependencies": {
     "eslint": "^8",
